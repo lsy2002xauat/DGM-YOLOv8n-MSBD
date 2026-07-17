@@ -1,0 +1,5 @@
+train: D:\ShoesDetection\datasets\images\train
+val: D:\ShoesDetection\datasets\images\val
+test:
+nc: 10
+names: ['361','adidas','anta','asics','erke','lining','nb','nike','saucony','xtep']
